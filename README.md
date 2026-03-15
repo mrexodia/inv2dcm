@@ -23,10 +23,10 @@ If you are searching for an **INV to DICOM converter**, **InVivo INV file reader
 
 ## Installation
 
-### From source
+### From PyPI
 
 ```bash
-pip install .
+pip install inv2dcm
 ```
 
 ### Development install
